@@ -1,0 +1,71 @@
+# ─── Secrets & Environment ───────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.secret
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# ─── Virtual Environments ────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+hybridenv/
+ENV/
+
+# ─── Data & Vector DB (user-supplied / generated at runtime) ─────────────────
+data/vector_db/
+data/documents/
+data/synthetic/
+data/synthetic/documents/
+data/synthetic/manifest.json
+data/synthetic/queries.json
+src/data/
+
+# ─── Logs & Runtime Artifacts ────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Evaluation & Experiment Outputs ─────────────────────────────────────────
+results/
+experiments/
+eval_benchmarks.json
+official_evaluation_results.json
+evaluation_results.json
+evaluation_summary.json
+evaluation_report.txt
+
+# ─── Temporary / Scratch ─────────────────────────────────────────────────────
+scratch/
+tmp/
+*.tmp
+
+# ─── Internal Project Docs (not for public/cloners) ──────────────────────────
+TEAM_DIVISION.md
+PROJECT_DOCUMENTATION.md
+
+# ─── OS & Editor Junk ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.codex
+
+# ─── Documents (report templates, not code) ──────────────────────────────────
+*.docx
+*.pdf
+*.pptx
+*.xlsx
