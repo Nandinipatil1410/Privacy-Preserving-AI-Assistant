@@ -41,8 +41,8 @@ ollama pull qwen2:0.5b
 ### Step 3 — Run the app
 
 ```bash
-git clone https://github.com/yourname/SecureDocAI.git
-cd SecureDocAI
+git clone https://github.com/yourname/Privacy-Preserving-AI-Assistant.git
+cd Privacy-Preserving-AI-Assistant
 pip install -r requirements.txt
 streamlit run src/app.py
 ```
@@ -108,21 +108,4 @@ Upload any of these to test the app immediately.
 - Your documents are **never uploaded** anywhere
 - The Hybrid mode only sends an **abstract version** of your query to the cloud — never the document content
 - All document processing happens on your machine
-
----
-
-*Built as part of Mini Project — Walchand College of Engineering, Sangli*
-```
-
----
-
-**Step 3: Add sample docs folder**
-
-```bash
-mkdir sample_docs
-# paste your 3 generated fake documents here
-git add .
-git commit -m "clean public release with setup guide"
-git push
-```
 
